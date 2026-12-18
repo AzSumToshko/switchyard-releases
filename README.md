@@ -1,7 +1,7 @@
 # Switchyard releases
 
 Installers and update files for Switchyard, a Windows app that lets coding agents hand work
-to each other and shows what each one is doing.
+to each other and shows what each one is doing, with an Android app to follow along.
 
 ## Install
 
@@ -14,7 +14,16 @@ SmartScreen asks for confirmation the first time: choose "More info", then "Run 
 To check a download yourself, compare the certificate thumbprint in the file's
 Properties > Digital Signatures with the one in `CERTIFICATE.md` here.
 
+## Android app
+
+The installer carries the Android app, and your computer hands it to your phone: in
+Switchyard open Settings, turn on the phone page and pair a phone, then follow the page it
+shows. `Switchyard.apk` is also attached to each release. Android 11 or later; the phone
+reaches the computer over Tailscale.
+
 ## Updates
 
-Installed copies look here for updates (`latest.json`) and only accept files signed with
-the project's update key.
+Installed copies look here for updates (`latest.json`), only accept files signed with the
+project's update key, and install a newer version by themselves when no task is running.
+The Android app shows what the computer serves, so it follows along; when the app itself
+has a newer version, it offers it.
